@@ -1,0 +1,3 @@
+/home/imane/embedded-linux/month01/session01/projects/embedded-linux-basics-lab/build/CMakeFiles/crashme.dir
+/home/imane/embedded-linux/month01/session01/projects/embedded-linux-basics-lab/build/CMakeFiles/edit_cache.dir
+/home/imane/embedded-linux/month01/session01/projects/embedded-linux-basics-lab/build/CMakeFiles/rebuild_cache.dir
