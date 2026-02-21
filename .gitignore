@@ -1,0 +1,4 @@
+build/
+strace.log
+core
+core.*

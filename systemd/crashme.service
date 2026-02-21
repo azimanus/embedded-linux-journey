@@ -1,0 +1,14 @@
+[Unit]
+Description=Crashme demo service (Embedded Linux Basics Lab)
+After=default.target
+
+[Service]
+Type=simple
+ExecStart=/home/imane/embedded-linux/month01/session01/projects/embedded-linux-basics-lab/build/crashme hello
+Restart=on-failure
+RestartSec=2
+StandardOutput=journal
+StandardError=journal
+
+[Install]
+WantedBy=default.target
